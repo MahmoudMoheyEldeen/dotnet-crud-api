@@ -1,0 +1,14 @@
+bin/
+obj/
+publish/
+.vs/
+logs/
+*.zip
+*.user
+*.pubxml
+*.publishsettings
+.postman/
+postman/
+# secrets: copy appsettings.example.json to appsettings.json
+appsettings.json
+appsettings.Production.json
